@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quarrybrief.pages.dev/sitemap.xml

@@ -1,0 +1,11 @@
+{
+ "slug": "quarrybrief",
+ "brand": "Quarrybrief",
+ "checkoutMode": "stripe",
+ "price_gbp": 7,
+ "stripe_payment_link": "https://buy.stripe.com/cNibIU2c6cqJgsb0zE3oA07",
+ "delivery": "Stripe redirect to Supabase private-bucket signed URL",
+ "trader_name": null,
+ "trader_address": null,
+ "trader_note": "Ev decides; never invented"
+}
